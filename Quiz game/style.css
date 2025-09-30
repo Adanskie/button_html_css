@@ -1,0 +1,89 @@
+.Request_now_Btn
+{
+    background-color: rgb(0, 0, 0);
+    color:white;
+    border: none;
+    width: 150px;
+    height: 50px;
+    margin-right: 20px;
+    font-size: 15px;
+    border-radius: none;
+    cursor: pointer;
+}
+.Add_to_Cart_Btn
+{
+    background-color: rgb(247, 233, 40);
+    color:black;
+    border:none;
+    width: 200px;
+    height: 40px;
+    border-radius: 50px;
+    margin-right: 20px;
+    font-size: 15px;
+    cursor: pointer;
+}
+.Sign_up_Btn
+{
+    background-color: rgb(46, 164, 79);
+    color:white;
+    border: none;
+    width: 120px;
+    height: 40px;
+    margin-right: 20px;
+    font-size: 15px;
+    border-radius: 10PX;
+    font-weight: bold;
+    cursor: pointer;
+}
+.Get_Started_Btn
+{
+    background-color: rgb(121, 82, 179);
+    color: white;
+    width: 150px;
+    height:55px;
+    margin-right: 20px;
+    font-size: 15px;
+    border: solid;
+    border-radius: 10px;
+    font-weight:bold;
+    cursor: pointer;
+}
+.Download_Btn
+{
+    background-color: rgb(255, 255, 255);
+    color: rgb(157, 160, 161);
+    width: 150px;
+    height: 50px;
+    margin-right: 20px;
+    font-size: 20px;
+    font-weight: bold;
+    border-radius: 5px;
+    border: solid 1px black;
+    cursor: pointer;
+}
+.Apply_on_company_website_Btn
+{
+    background-color: rgb(31, 111, 230);
+    color: white;
+    width:270px;
+    height: 50px;
+    margin-right: 20px;
+    font-size:15px;
+    font-weight: bold;
+    border-radius: 20px;
+    border:none;
+    cursor: pointer;
+}
+.Save_Btn
+{
+    background-color: rgb(255, 255, 255);
+    color: rgb(32, 102, 231);
+    width: 100px;
+    height: 40px;
+    margin-right: 20px;
+    font-size: 15px;
+    font-weight: bold;
+    border: solid 1px rgb(32, 102, 231);
+    border-radius: 20px;
+    cursor: pointer;
+}
